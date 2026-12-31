@@ -1,0 +1,15 @@
+{
+  "calls": [
+    {
+      "target": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+      "allowFailure": false,
+      "callData": "0x095ea7b3000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "target": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "allowFailure": true,
+      "value": "1000000000000000",
+      "callData": "0xd0e30db0"
+    }
+  ]
+}
